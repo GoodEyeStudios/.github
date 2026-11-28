@@ -16,5 +16,7 @@ Apps we miss, rebuilt. Apps that suck, fixed. All built with AI, and you get to 
 What's really going on inside old games: hidden ratings, formulas and bugs, with the data behind each video.
 **[game-research](https://github.com/GoodEyeStudios/game-research)**:
 
+- [NBA Hangtime (Nintendo 64)](https://github.com/GoodEyeStudios/game-research/tree/main/nba-hangtime-n64)
+- [NBA Live 95 (Sega Genesis)](https://github.com/GoodEyeStudios/game-research/tree/main/nba-live-95)
 - [Tecmo NBA Basketball (NES)](https://github.com/GoodEyeStudios/game-research/tree/main/tecmo-nba-basketball)
 - [Tecmo Super Bowl (NES)](https://github.com/GoodEyeStudios/game-research/tree/main/tecmo-super-bowl)
